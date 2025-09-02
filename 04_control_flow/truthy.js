@@ -1,0 +1,54 @@
+// const userEmail = 0n
+// const userEmail = function(){}
+const userEmail = []
+
+if (userEmail) {
+    console.log("Got user email");                  //RIGHT
+} else {
+    console.log("Don't have user email");       
+}
+
+//----------------------------------------------------------------
+// falsy values
+
+// false, 0, -0, BigInt-->0n, "", null, undefined, NaN
+
+//----------------------------------------------------------------
+//truthy values
+// "0", 'false', " ", [], {}, function(){} , 
+
+//----------------------------------------------------------------
+// if (userEmail.length === 0) {
+//     console.log("Array is empty");             //RIGHT
+// }
+
+// const emptyObj = {}
+
+// if (Object.keys(emptyObj).length === 0) {
+//     console.log("Object is empty");            //RIGHT
+// }
+
+//----------------------------------------------------------------
+false == 0
+0 == ''
+false == ''
+// Always return true
+
+//----------------------------------------------------------------
+// // Nullish Coalescing Operator (??): null undefined
+// First value print but it should't be null/undefined 
+// let val1;
+// val1 = 5 ?? 10
+// val1 = null ?? 10
+// val1 = undefined ?? 15
+// val1 = null ?? 10 ?? 20
+
+// console.log(val1);
+
+//----------------------------------------------------------------
+// // Terniary Operator
+
+// // condition ? true : false
+
+// const iceTeaPrice = 100
+// iceTeaPrice <= 80 ? console.log("less than 80") : console.log("more than 80")    //RIGHT

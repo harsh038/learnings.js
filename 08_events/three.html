@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai aur Javascript</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+</body>
+<script>
+//     const sayDate = function(str){
+//         console.log(str, Date.now());
+//     }
+// // setInterval(handler, delay )
+//     const intervalId = setInterval(sayDate, 1000, "hi")
+
+//     clearInterval(intervalId)
+
+
+    //---------------------------------
+    let starting;
+    let st =function(sting){
+        console.log(sting);
+    }
+    document.querySelector("#start").addEventListener("click", function(){
+    
+         starting = setInterval(st,1000,"harsh");
+    });
+    document.querySelector("#stop").addEventListener("click", function(e){
+        e.preventDefault(); 
+        clearInterval( starting );
+    })
+
+</script>
+</html>
