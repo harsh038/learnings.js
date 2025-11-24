@@ -70,8 +70,5 @@ let gameCounter = 100
 // console.log(gameCounter++);       //100
 // console.log(++gameCounter);       //102
 
-// link to study
-//https://www.youtube.com/watch?v=sscX432bMZo&t=1664s
-//https://github.com/hiteshchoudhary/js-hindi-youtube/blob/main/01_basics/03_conversionOperation.js
 //https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Increment
 // https://tc39.es/ecma262/multipage/abstract-operations.html#sec-type-conversion
